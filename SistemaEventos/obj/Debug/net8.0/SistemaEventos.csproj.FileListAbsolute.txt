@@ -143,3 +143,4 @@ C:\Users\52918563862\Desktop\SOE\SistemaEventos\obj\Debug\net8.0\refint\SistemaE
 C:\Users\52918563862\Desktop\SOE\SistemaEventos\obj\Debug\net8.0\SistemaEventos.pdb
 C:\Users\52918563862\Desktop\SOE\SistemaEventos\obj\Debug\net8.0\SistemaEventos.genruntimeconfig.cache
 C:\Users\52918563862\Desktop\SOE\SistemaEventos\obj\Debug\net8.0\ref\SistemaEventos.dll
+C:\Users\52918563862\Desktop\SOE\SistemaEventos\obj\Debug\net8.0\SistemaEventos.sourcelink.json

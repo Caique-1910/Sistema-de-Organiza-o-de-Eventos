@@ -22,10 +22,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="DTOs\InscricaoDto\" />
     <Folder Include="DTOs\Log_AlteracaoEventoDto\" />
-    <Folder Include="DTOs\ParticipanteDto\" />
-    <Folder Include="DTOs\PalestranteDto\" />
   </ItemGroup>
 
 </Project>

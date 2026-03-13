@@ -7,8 +7,8 @@ namespace SistemaEventos.Interfaces
         List<Evento> Listar();
         Evento ObterPorId(int id);
         bool EventoExiste(string nome, int?  idEventoAtual = null);
-        void Adicionar(Evento evento, List<int> palestrantesIds);
-        void Atualizar(Evento evento, List<int> palestrantesIds);
+        void Adicionar(Evento evento);
+        void Atualizar(Evento evento);
         void Deletar(int id);
     }
 }

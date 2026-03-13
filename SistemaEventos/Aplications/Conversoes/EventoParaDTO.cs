@@ -12,9 +12,7 @@ namespace SistemaEventos.Aplications.Conversoes
                 EventoID = evento.EventoID,
                 Nome = evento.Nome,
                 Data = evento.Data,
-                Local = evento.Local,
-                PalestranteID = evento.PalestrantesIDs.Select(p => p.PalestranteID).ToList(),
-                Palestrantes = evento.Palestrantes.Select(p => p.Nome).ToList()
+                Local = evento.Local
             };
         }
     }

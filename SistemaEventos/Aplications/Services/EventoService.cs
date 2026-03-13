@@ -21,7 +21,7 @@ namespace SistemaEventos.Aplications.Services
 
             List<LerEventoDTO> eventosDTO = eventos.Select(EventoParaDTO.ConverterParaDto).ToList();
 
-            return eventosDTO;
+            return eventos;
         }
 
         public LerEventoDTO ObterPorId(int id)
@@ -65,7 +65,7 @@ namespace SistemaEventos.Aplications.Services
                 Data = eventoDTO.Data,
                 Local = eventoDTO.Local
             };
-            _repository.Adicionar(evento, eventoDTO.PalestrantesIds);
+            _repository.Adicionar(evento);
             return EventoParaDTO.ConverterParaDto(evento);
         }
 
@@ -93,7 +93,7 @@ namespace SistemaEventos.Aplications.Services
                 evento.Local = atualizarEventoDTO.Local;
             }
 
-            _repository.Atualizar(evento, atualizarEventoDTO.PalestrantesIds);
+            _repository.Atualizar(evento);
             return EventoParaDTO.ConverterParaDto(evento);
         }
 

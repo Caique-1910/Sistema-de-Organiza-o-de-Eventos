@@ -38,19 +38,13 @@ namespace SistemaEventos.Repository
             return eventoConsultado.Any(evento => evento.Nome == nome);
         }
 
-        public void Adicionar(Evento evento, List<int> palestrantes)
+        public void Adicionar(Evento evento)
         {
-            List<Palestrante> palestrantesConsultados = _context.Palestrante.Where(p => palestrantes.Contains(p.PalestranteID)).ToList();
-
-            evento.Palestrante = palestrantesConsultados;
-
-            evento.Palestrante = palestrantesConsultados;
-
             _context.Evento.Add(evento);
             _context.SaveChanges();
         }
 
-        public void Atualizar(Evento evento, List<int> palestrantesIds)
+        public void Atualizar(Evento evento)
         {
             Evento? eventoBanco = _context.Evento.Include(evento => evento.Palestrante).FirstOrDefault(eventoAux => eventoAux.EventoID == evento.EventoID);
 
@@ -62,15 +56,6 @@ namespace SistemaEventos.Repository
             eventoBanco.Nome = evento.Nome;
             eventoBanco.Data = evento.Data;
             eventoBanco.Local = evento.Local;
-
-            var palestrantes = _context.Palestrante.Where(palestrante => palestrantesIds.Contains(palestrante.PalestranteID)).ToList();
-
-            eventoBanco.Palestrante.Clear(); // Limpa as categorias atuais do produto e não apaga as categorias do banco, só remove o vinculo entre produto e categoria
-
-            foreach (var palestrante in palestrantes)
-            {
-                eventoBanco.Palestrante.Add(palestrante);
-            }
 
             _context.SaveChanges();
         }
