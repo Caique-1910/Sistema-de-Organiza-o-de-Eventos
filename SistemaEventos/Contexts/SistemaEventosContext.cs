@@ -20,8 +20,6 @@ public partial class SistemaEventosContext : DbContext
 
     public virtual DbSet<Inscricao> Inscricao { get; set; }
 
-    public virtual DbSet<Log_AlteracaoEvento> Log_AlteracaoEvento { get; set; }
-
     public virtual DbSet<Palestrante> Palestrante { get; set; }
 
     public virtual DbSet<Participante> Participante { get; set; }
@@ -61,19 +59,7 @@ public partial class SistemaEventosContext : DbContext
                 .HasConstraintName("FK_Inscricao_Participante");
         });
 
-        modelBuilder.Entity<Log_AlteracaoEvento>(entity =>
-        {
-            entity.HasKey(e => e.LogAlteracaoEvento).HasName("PK__Log_Alte__E775D1C838DF7142");
-
-            entity.Property(e => e.LocalAnterior)
-                .HasMaxLength(45)
-                .IsUnicode(false);
-
-            entity.HasOne(d => d.IdEventoNavigation).WithMany(p => p.Log_AlteracaoEvento)
-                .HasForeignKey(d => d.IdEvento)
-                .OnDelete(DeleteBehavior.ClientSetNull)
-                .HasConstraintName("FK_LogEvento_Evento");
-        });
+    
 
         modelBuilder.Entity<Palestrante>(entity =>
         {

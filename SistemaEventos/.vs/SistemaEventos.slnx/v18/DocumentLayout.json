@@ -3,108 +3,44 @@
   "WorkspaceRootPath": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\aplications\\services\\inscricaoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:aplications\\services\\inscricaoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\repository\\inscricaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:repository\\inscricaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\aplications\\services\\participanteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:aplications\\services\\participanteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\controllers\\palestrantecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:controllers\\palestrantecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\controllers\\participantecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:controllers\\participantecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\dtos\\participantedto\\atualizarparticipantedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:dtos\\participantedto\\atualizarparticipantedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\controllers\\eventocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:controllers\\eventocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\aplications\\services\\eventoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:aplications\\services\\eventoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\dtos\\eventodto\\atualizareventodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:dtos\\eventodto\\atualizareventodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\aplications\\conversoes\\eventoparadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:aplications\\conversoes\\eventoparadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\contexts\\sistemaeventoscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:contexts\\sistemaeventoscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\repository\\eventorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:repository\\eventorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\interfaces\\ieventorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:interfaces\\ieventorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\aplications\\services\\eventoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:aplications\\services\\eventoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\dtos\\eventodto\\lereventodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:dtos\\eventodto\\lereventodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\domains\\log_alteracaoevento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:domains\\log_alteracaoevento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\dtos\\eventodto\\criareventodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:dtos\\eventodto\\criareventodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\controllers\\palestrantecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:controllers\\palestrantecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\controllers\\inscricaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:controllers\\inscricaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\repository\\inscricaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:repository\\inscricaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\aplications\\services\\inscricaoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:aplications\\services\\inscricaoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\aplications\\services\\palestranteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:aplications\\services\\palestranteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\dtos\\inscricaodto\\lerinscricaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:dtos\\inscricaodto\\lerinscricaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\aplications\\services\\participanteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:aplications\\services\\participanteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\dtos\\inscricaodto\\criarinscricaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:dtos\\inscricaodto\\criarinscricaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\domains\\inscricao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:domains\\inscricao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\domains\\participante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:domains\\participante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\interfaces\\iinscricaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:interfaces\\iinscricaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\dtos\\palestrantedto\\lerpalestrantedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:dtos\\palestrantedto\\lerpalestrantedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\repository\\palestranterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:repository\\palestranterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\repository\\participanterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:repository\\participanterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\dtos\\participantedto\\lerparticipantedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -115,6 +51,14 @@
       "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:dtos\\participantedto\\criarparticipantedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\dtos\\participantedto\\atualizarparticipantedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:dtos\\participantedto\\atualizarparticipantedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\interfaces\\ieventorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:interfaces\\ieventorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\interfaces\\iparticipanterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:interfaces\\iparticipanterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -123,16 +67,80 @@
       "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:interfaces\\ipalestranterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\exceptions\\domainexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:exceptions\\domainexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\repository\\palestranterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:repository\\palestranterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\repository\\participanterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:repository\\participanterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\interfaces\\iinscricaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:interfaces\\iinscricaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\dtos\\eventodto\\atualizareventodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:dtos\\eventodto\\atualizareventodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\dtos\\eventodto\\criareventodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:dtos\\eventodto\\criareventodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\dtos\\eventodto\\lereventodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:dtos\\eventodto\\lereventodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\domains\\inscricao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:domains\\inscricao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\domains\\evento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:domains\\evento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\contexts\\sistemaeventoscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:contexts\\sistemaeventoscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\controllers\\participantecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:controllers\\participantecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\aplications\\conversoes\\eventoparadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:aplications\\conversoes\\eventoparadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\domains\\palestrante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:domains\\palestrante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\domains\\participante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:domains\\participante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\controllers\\eventocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:controllers\\eventocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\controllers\\inscricaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:controllers\\inscricaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\dtos\\inscricaodto\\lerinscricaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:dtos\\inscricaodto\\lerinscricaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\dtos\\palestrantedto\\lerpalestrantedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:dtos\\palestrantedto\\lerpalestrantedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|c:\\users\\52918563862\\desktop\\soe\\sistemaeventos\\exceptions\\domainexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C2D86E2-B992-246C-CF27-A4D10F4A2206}|SistemaEventos.csproj|solutionrelative:exceptions\\domainexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -147,19 +155,55 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "SistemaEventosContext.cs",
+              "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Contexts\\SistemaEventosContext.cs",
+              "RelativeDocumentMoniker": "Contexts\\SistemaEventosContext.cs",
+              "ToolTip": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Contexts\\SistemaEventosContext.cs",
+              "RelativeToolTip": "Contexts\\SistemaEventosContext.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAwBQAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T13:54:17.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Palestrante.cs",
+              "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Domains\\Palestrante.cs",
+              "RelativeDocumentMoniker": "Domains\\Palestrante.cs",
+              "ToolTip": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Domains\\Palestrante.cs",
+              "RelativeToolTip": "Domains\\Palestrante.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T12:52:32.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Log_AlteracaoEvento.cs",
+              "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Domains\\Log_AlteracaoEvento.cs",
+              "RelativeDocumentMoniker": "Domains\\Log_AlteracaoEvento.cs",
+              "ToolTip": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Domains\\Log_AlteracaoEvento.cs",
+              "RelativeToolTip": "Domains\\Log_AlteracaoEvento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T12:52:29.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAAkAAAAAAAAAA==",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T13:49:47.034Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-13T13:49:47.034Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 29,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
@@ -167,12 +211,11 @@
               "RelativeToolTip": "appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-03-13T13:41:51.493Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-13T13:41:51.493Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 31,
               "Title": "InscricaoController.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Controllers\\InscricaoController.cs",
               "RelativeDocumentMoniker": "Controllers\\InscricaoController.cs",
@@ -180,38 +223,35 @@
               "RelativeToolTip": "Controllers\\InscricaoController.cs",
               "ViewState": "AgIAAAoAAAAAAAAAAAAAABkAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T13:32:44.225Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-13T13:32:44.225Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
               "Title": "InscricaoService.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Aplications\\Services\\InscricaoService.cs",
               "RelativeDocumentMoniker": "Aplications\\Services\\InscricaoService.cs",
               "ToolTip": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Aplications\\Services\\InscricaoService.cs",
               "RelativeToolTip": "Aplications\\Services\\InscricaoService.cs",
-              "ViewState": "AgIAACoAAAAAAAAAAAApwEIAAAAlAAAAAAAAAA==",
+              "ViewState": "AgIAACoAAAAAAAAAAAApwDMAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T13:18:09.923Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-13T13:18:09.923Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 9,
               "Title": "CriarInscricaoDTO.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\DTOs\\InscricaoDto\\CriarInscricaoDTO.cs",
               "RelativeDocumentMoniker": "DTOs\\InscricaoDto\\CriarInscricaoDTO.cs",
               "ToolTip": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\DTOs\\InscricaoDto\\CriarInscricaoDTO.cs",
               "RelativeToolTip": "DTOs\\InscricaoDto\\CriarInscricaoDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T13:17:15.677Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-13T13:17:15.677Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 22,
               "Title": "Inscricao.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Domains\\Inscricao.cs",
               "RelativeDocumentMoniker": "Domains\\Inscricao.cs",
@@ -219,12 +259,11 @@
               "RelativeToolTip": "Domains\\Inscricao.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T13:16:46.458Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-13T13:16:46.458Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 32,
               "Title": "LerInscricaoDTO.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\DTOs\\InscricaoDto\\LerInscricaoDTO.cs",
               "RelativeDocumentMoniker": "DTOs\\InscricaoDto\\LerInscricaoDTO.cs",
@@ -232,25 +271,23 @@
               "RelativeToolTip": "DTOs\\InscricaoDto\\LerInscricaoDTO.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T13:10:02.496Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-13T13:10:02.496Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "InscricaoRepository.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Repository\\InscricaoRepository.cs",
               "RelativeDocumentMoniker": "Repository\\InscricaoRepository.cs",
               "ToolTip": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Repository\\InscricaoRepository.cs",
               "RelativeToolTip": "Repository\\InscricaoRepository.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAwwC4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABIAAAAAAAAAAAAlwCEAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T12:57:05.632Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-13T12:57:05.632Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 18,
               "Title": "IInscricaoRepository.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Interfaces\\IInscricaoRepository.cs",
               "RelativeDocumentMoniker": "Interfaces\\IInscricaoRepository.cs",
@@ -258,47 +295,44 @@
               "RelativeToolTip": "Interfaces\\IInscricaoRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T12:54:27.314Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-13T12:54:27.314Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 1,
               "Title": "EventoRepository.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Repository\\EventoRepository.cs",
               "RelativeDocumentMoniker": "Repository\\EventoRepository.cs",
               "ToolTip": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Repository\\EventoRepository.cs",
               "RelativeToolTip": "Repository\\EventoRepository.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAAAIwDkAAAAtAAAAAAAAAA==",
+              "ViewState": "AgIAAEYAAAAAAAAAAAD4v0YAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-12T12:27:31.191Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 2,
               "Title": "EventoService.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Aplications\\Services\\EventoService.cs",
               "RelativeDocumentMoniker": "Aplications\\Services\\EventoService.cs",
               "ToolTip": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Aplications\\Services\\EventoService.cs",
               "RelativeToolTip": "Aplications\\Services\\EventoService.cs",
-              "ViewState": "AgIAADUAAAAAAAAAAAAIwEcAAAAtAAAAAAAAAA==",
+              "ViewState": "AgIAAFkAAAAAAAAAAAD4v2kAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-12T13:21:37.827Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-12T13:21:37.827Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 7,
               "Title": "PalestranteService.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Aplications\\Services\\PalestranteService.cs",
               "RelativeDocumentMoniker": "Aplications\\Services\\PalestranteService.cs",
               "ToolTip": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Aplications\\Services\\PalestranteService.cs",
               "RelativeToolTip": "Aplications\\Services\\PalestranteService.cs",
-              "ViewState": "AgIAAFEAAAAAAAAAAAAmwGYAAAAkAAAAAAAAAA==",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAwwFgAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T11:22:51.855Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-13T11:22:51.855Z"
             },
             {
               "$type": "Document",
@@ -310,25 +344,23 @@
               "RelativeToolTip": "Interfaces\\IEventoRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-12T12:22:41.928Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-12T12:22:41.928Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 16,
               "Title": "PalestranteRepository.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Repository\\PalestranteRepository.cs",
               "RelativeDocumentMoniker": "Repository\\PalestranteRepository.cs",
               "ToolTip": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Repository\\PalestranteRepository.cs",
               "RelativeToolTip": "Repository\\PalestranteRepository.cs",
-              "ViewState": "AgIAAC4AAAAAAAAAAAAcwEcAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAWwDAAAABAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T11:03:42.06Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-13T11:03:42.06Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 33,
               "Title": "LerPalestranteDTO.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\DTOs\\PalestranteDto\\LerPalestranteDTO.cs",
               "RelativeDocumentMoniker": "DTOs\\PalestranteDto\\LerPalestranteDTO.cs",
@@ -336,12 +368,11 @@
               "RelativeToolTip": "DTOs\\PalestranteDto\\LerPalestranteDTO.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T11:21:01.643Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-13T11:21:01.643Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 27,
               "Title": "Participante.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Domains\\Participante.cs",
               "RelativeDocumentMoniker": "Domains\\Participante.cs",
@@ -349,51 +380,47 @@
               "RelativeToolTip": "Domains\\Participante.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T12:34:13.063Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-13T12:34:13.063Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 24,
               "Title": "ParticipanteController.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Controllers\\ParticipanteController.cs",
               "RelativeDocumentMoniker": "Controllers\\ParticipanteController.cs",
               "ToolTip": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Controllers\\ParticipanteController.cs",
               "RelativeToolTip": "Controllers\\ParticipanteController.cs",
-              "ViewState": "AgIAADMAAAAAAAAAAIAwwD8AAAAnAAAAAAAAAA==",
+              "ViewState": "AgIAADMAAAAAAAAAAIAwwDsAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T12:49:26.283Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-13T12:49:26.283Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 8,
               "Title": "ParticipanteService.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Aplications\\Services\\ParticipanteService.cs",
               "RelativeDocumentMoniker": "Aplications\\Services\\ParticipanteService.cs",
               "ToolTip": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Aplications\\Services\\ParticipanteService.cs",
               "RelativeToolTip": "Aplications\\Services\\ParticipanteService.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAIAwwCMAAAAkAAAAAAAAAA==",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAvwFkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T12:36:00.25Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-13T12:36:00.25Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 17,
               "Title": "ParticipanteRepository.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Repository\\ParticipanteRepository.cs",
               "RelativeDocumentMoniker": "Repository\\ParticipanteRepository.cs",
               "ToolTip": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Repository\\ParticipanteRepository.cs",
               "RelativeToolTip": "Repository\\ParticipanteRepository.cs",
-              "ViewState": "AgIAADMAAAAAAAAAAAAmwEgAAAA8AAAAAAAAAA==",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAtwCsAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T11:55:00.727Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-13T11:55:00.727Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 12,
               "Title": "AtualizarParticipanteDTO.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\DTOs\\ParticipanteDto\\AtualizarParticipanteDTO.cs",
               "RelativeDocumentMoniker": "DTOs\\ParticipanteDto\\AtualizarParticipanteDTO.cs",
@@ -401,12 +428,11 @@
               "RelativeToolTip": "DTOs\\ParticipanteDto\\AtualizarParticipanteDTO.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T12:38:38.725Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-13T12:38:38.725Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 10,
               "Title": "LerParticipanteDTO.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\DTOs\\ParticipanteDto\\LerParticipanteDTO.cs",
               "RelativeDocumentMoniker": "DTOs\\ParticipanteDto\\LerParticipanteDTO.cs",
@@ -414,12 +440,11 @@
               "RelativeToolTip": "DTOs\\ParticipanteDto\\LerParticipanteDTO.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T12:37:51.434Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-13T12:37:51.434Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 11,
               "Title": "CriarParticipanteDTO.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\DTOs\\ParticipanteDto\\CriarParticipanteDTO.cs",
               "RelativeDocumentMoniker": "DTOs\\ParticipanteDto\\CriarParticipanteDTO.cs",
@@ -427,12 +452,11 @@
               "RelativeToolTip": "DTOs\\ParticipanteDto\\CriarParticipanteDTO.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T12:36:42.378Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-13T12:36:42.378Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 4,
               "Title": "PalestranteController.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Controllers\\PalestranteController.cs",
               "RelativeDocumentMoniker": "Controllers\\PalestranteController.cs",
@@ -440,25 +464,23 @@
               "RelativeToolTip": "Controllers\\PalestranteController.cs",
               "ViewState": "AgIAADIAAAAAAAAAAIAwwEAAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T11:44:56.789Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-13T11:44:56.789Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 14,
               "Title": "IParticipanteRepository.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Interfaces\\IParticipanteRepository.cs",
               "RelativeDocumentMoniker": "Interfaces\\IParticipanteRepository.cs",
               "ToolTip": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Interfaces\\IParticipanteRepository.cs",
               "RelativeToolTip": "Interfaces\\IParticipanteRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAUAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T11:53:17.846Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-13T11:53:17.846Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 30,
               "Title": "EventoController.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Controllers\\EventoController.cs",
               "RelativeDocumentMoniker": "Controllers\\EventoController.cs",
@@ -466,12 +488,11 @@
               "RelativeToolTip": "Controllers\\EventoController.cs",
               "ViewState": "AgIAABgAAAAAAAAAAAASwEAAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T11:45:12.608Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-13T11:45:12.608Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 25,
               "Title": "EventoParaDTO.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Aplications\\Conversoes\\EventoParaDTO.cs",
               "RelativeDocumentMoniker": "Aplications\\Conversoes\\EventoParaDTO.cs",
@@ -479,12 +500,11 @@
               "RelativeToolTip": "Aplications\\Conversoes\\EventoParaDTO.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-12T13:24:34.19Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-12T13:24:34.19Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 21,
               "Title": "LerEventoDTO.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\DTOs\\EventoDto\\LerEventoDTO.cs",
               "RelativeDocumentMoniker": "DTOs\\EventoDto\\LerEventoDTO.cs",
@@ -492,12 +512,11 @@
               "RelativeToolTip": "DTOs\\EventoDto\\LerEventoDTO.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-12T13:15:51.344Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-12T13:15:51.344Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 15,
               "Title": "IPalestranteRepository.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Interfaces\\IPalestranteRepository.cs",
               "RelativeDocumentMoniker": "Interfaces\\IPalestranteRepository.cs",
@@ -505,12 +524,11 @@
               "RelativeToolTip": "Interfaces\\IPalestranteRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T11:03:11.478Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-13T11:03:11.478Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 20,
               "Title": "CriarEventoDTO.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\DTOs\\EventoDto\\CriarEventoDTO.cs",
               "RelativeDocumentMoniker": "DTOs\\EventoDto\\CriarEventoDTO.cs",
@@ -518,12 +536,11 @@
               "RelativeToolTip": "DTOs\\EventoDto\\CriarEventoDTO.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-12T13:16:22.573Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-12T13:16:22.573Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 34,
               "Title": "DomainException.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Exceptions\\DomainException.cs",
               "RelativeDocumentMoniker": "Exceptions\\DomainException.cs",
@@ -535,7 +552,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 23,
               "Title": "Evento.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Domains\\Evento.cs",
               "RelativeDocumentMoniker": "Domains\\Evento.cs",
@@ -547,7 +564,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 19,
               "Title": "AtualizarEventoDTO.cs",
               "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\DTOs\\EventoDto\\AtualizarEventoDTO.cs",
               "RelativeDocumentMoniker": "DTOs\\EventoDto\\AtualizarEventoDTO.cs",
@@ -555,20 +572,7 @@
               "RelativeToolTip": "DTOs\\EventoDto\\AtualizarEventoDTO.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-12T13:18:01.171Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "SistemaEventosContext.cs",
-              "DocumentMoniker": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Contexts\\SistemaEventosContext.cs",
-              "RelativeDocumentMoniker": "Contexts\\SistemaEventosContext.cs",
-              "ToolTip": "C:\\Users\\52918563862\\Desktop\\SOE\\SistemaEventos\\Contexts\\SistemaEventosContext.cs",
-              "RelativeToolTip": "Contexts\\SistemaEventosContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-12T12:16:41.302Z"
+              "WhenOpened": "2026-03-12T13:18:01.171Z"
             }
           ]
         }

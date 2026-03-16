@@ -41,7 +41,7 @@ namespace SistemaEventos.Controllers
 
         [HttpPost]
 
-        public ActionResult Adicionar(CriarParticipanteDTO participanteDto)
+        public ActionResult<LerParticipanteDTO> Adicionar(CriarParticipanteDTO participanteDto)
         {
             try
             {
@@ -57,7 +57,7 @@ namespace SistemaEventos.Controllers
 
         [HttpPut("{id}")]
 
-        public ActionResult Atualizar(int id ,AtualizarParticipanteDTO participanteDto)
+        public ActionResult<LerParticipanteDTO> Atualizar(int id ,AtualizarParticipanteDTO participanteDto)
         {
             try
             {

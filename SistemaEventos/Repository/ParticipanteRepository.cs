@@ -45,7 +45,7 @@ namespace SistemaEventos.Repository
             _context.SaveChanges();
         }
 
-        public void Atualizar(Participante participante, int id)
+        public void Atualizar(Participante participante)
         {
             Participante? participanteBanco = _context.Participante.FirstOrDefault(Aux => Aux.ParticipanteID == participante.ParticipanteID);
 

@@ -79,14 +79,14 @@ namespace SistemaEventos.Aplications.Services
             return LerDTO(participante);
         }
 
-        public LerParticipanteDTO Atualizar(int id, AtualizarParticipanteDTO atualizarPalestranteDTO)
+        public LerParticipanteDTO Atualizar(int id, AtualizarParticipanteDTO atualizarParticipanteDTO)
         {
             Participante participanteBanco = _repository.ObterPorId(id);
 
-            participanteBanco.Nome = atualizarPalestranteDTO.Nome;
-            participanteBanco.Email = atualizarPalestranteDTO.Email;
+            participanteBanco.Nome = atualizarParticipanteDTO.Nome;
+            participanteBanco.Email = atualizarParticipanteDTO.Email;
 
-            _repository.Adicionar(participanteBanco);
+            _repository.Atualizar(participanteBanco);
 
             return LerDTO(participanteBanco);
         }

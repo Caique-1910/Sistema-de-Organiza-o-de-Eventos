@@ -47,7 +47,8 @@ namespace SistemaEventos.Aplications.Services
         {
             Inscricao inscricao = new Inscricao
             {
-    
+                IdEvento = inscricaoDto.IdEvento,
+                IdParticipante = inscricaoDto.IdParticipante
             };
 
             _repository.Adicionar(inscricao);

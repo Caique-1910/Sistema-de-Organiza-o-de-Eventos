@@ -16,7 +16,7 @@ namespace SistemaEventos.Repository
 
         public List<Palestrante> Listar()
         {
-            List<Palestrante> palestrantes = _context.Palestrante.Include(palestranteDb => palestranteDb.Evento).ToList();
+            List<Palestrante> palestrantes = _context.Palestrante.ToList();
             return palestrantes;
         }
 
@@ -46,7 +46,7 @@ namespace SistemaEventos.Repository
 
         public void Atualizar(Palestrante palestrante)
         {
-            Palestrante? palestranteBanco = _context.Palestrante.Include(aux => aux.Evento).FirstOrDefault(Aux => Aux.PalestranteID == palestrante.PalestranteID);
+            Palestrante? palestranteBanco = _context.Palestrante.FirstOrDefault(Aux => Aux.PalestranteID == palestrante.PalestranteID);
 
             if (palestranteBanco == null)
             {

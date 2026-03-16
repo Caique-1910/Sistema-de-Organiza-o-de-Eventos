@@ -81,12 +81,12 @@ namespace SistemaEventos.Aplications.Services
 
         public LerPalestranteDTO Atualizar(int id, AtualizarPalestranteDTO atualizarPalestranteDTO)
         {
-            Palestrante palestranteBanco = _repository.ObterPorId(id);
+            Palestrante? palestranteBanco = _repository.ObterPorId(id);
 
             palestranteBanco.Nome = atualizarPalestranteDTO.Nome;
             palestranteBanco.Especialidade = atualizarPalestranteDTO.Especialidade;
 
-            _repository.Adicionar(palestranteBanco);
+            _repository.Atualizar(palestranteBanco);
 
             return LerDTO(palestranteBanco);
         }

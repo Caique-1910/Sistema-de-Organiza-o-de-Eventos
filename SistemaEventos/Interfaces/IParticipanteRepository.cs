@@ -8,7 +8,7 @@ namespace SistemaEventos.Interfaces
         Participante ObterPorId(int id);
         bool ParticipanteExiste(string nome, int? idPartcipanteAtual = null);
         void Adicionar(Participante participante);
-        void Atualizar(Participante participante ,int id);
+        void Atualizar(Participante participante);
         void Deletar(int id);
     }
 }

@@ -3,7 +3,7 @@
     public class CriarInscricaoDTO
     {
         public int InscricaoId { get; set; }
-        public int ParticpanteId { get; set; }
-        public int EventosId { get; set; }
+        public int IdParticipante { get; set; }
+        public int IdEvento { get; set; }
     }
 }

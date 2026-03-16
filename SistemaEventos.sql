@@ -62,27 +62,17 @@ CREATE TABLE PalestranteEvento (
 
     CONSTRAINT FK_PalestranteEvento_Palestrante
         FOREIGN KEY (PalestranteID)
-        REFERENCES Palestrante(PalestranteID),
+        REFERENCES Palestrante(PalestranteID) ON DELETE CASCADE,
 
     CONSTRAINT FK_PalestranteEvento_Evento
         FOREIGN KEY (EventoID)
-        REFERENCES Evento(EventoID)
+        REFERENCES Evento(EventoID) ON DELETE CASCADE
 );
 GO
 
--- TABELA LOG ALTERACAO EVENTO
 
-CREATE TABLE Log_AlteracaoEvento (
-    LogAlteracaoEvento INT IDENTITY(1,1) PRIMARY KEY,
-    IdEvento INT NOT NULL,
-    LocalAnterior VARCHAR(45),
-    DataAnterior DATE,
 
-    CONSTRAINT FK_LogEvento_Evento
-        FOREIGN KEY (IdEvento)
-        REFERENCES Evento(EventoID)
-);
-GO
+
 
 --Inserts
 
@@ -123,25 +113,3 @@ INSERT INTO PalestranteEvento (PalestranteID, EventoID) VALUES
 GO
 
 
---Trigger de log
-CREATE TRIGGER TR_LogAlteracaoEvento
-ON Evento
-AFTER UPDATE
-AS
-BEGIN
-
-INSERT INTO Log_AlteracaoEvento (IdEvento, LocalAnterior, DataAnterior)
-
-SELECT
-    d.EventoID,
-    d.Local,
-    d.Data
-FROM deleted d
-JOIN inserted i
-ON d.EventoID = i.EventoID
-WHERE
-    d.Local <> i.Local
-    OR d.Data <> i.Data;
-
-END;
-GO

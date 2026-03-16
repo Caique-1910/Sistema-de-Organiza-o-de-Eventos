@@ -16,7 +16,7 @@ namespace SistemaEventos.Repository
 
         public List<Evento> Listar()
         {
-            List<Evento> eventos = _context.Evento.Include(eventoDb => eventoDb.Palestrante).ToList();
+            List<Evento> eventos = _context.Evento.ToList();
             return eventos;
         }
 
